@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Home Page -->
+
+    <div id="homePage" class="container">
+
+        <h1>Task Planner</h1>
+
+        <p>
+            Organize your tasks, set your priorities, and get things done efficiently.
+        </p>
+
+        <button onclick="openTodo()">
+            Get Started
+        </button>
+
+    </div>
+
+    <!-- To Do Page -->
+
+    <div id="todoPage" class="container" style="display:none;">
+
+        <h1>Task Planner</h1>
+
+        <p id="dateTime"></p>
+
+        <input
+        type="text"
+        id="searchTask"
+        placeholder="Search Task..."
+        onkeyup="searchTask()">
+
+        <br><br>
+
+        <input
+        type="text"
+        id="taskInput"
+        placeholder="Enter a task">
+
+        <button onclick="addTask()">
+            Add Task
+        </button>
+
+        <p id="taskCount">
+            Total Tasks: 0 | Completed: 0 | Pending: 0
+        </p>
+
+        <ul id="taskList"></ul>
+
+        <button onclick="clearAllTasks()">
+            Clear All Tasks
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
